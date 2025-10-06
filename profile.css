@@ -1,0 +1,397 @@
+html{
+  scroll-behavior: smooth;
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+html{
+  scroll-behavior: smooth;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+    background-color: #111828;
+
+}
+h1 span{
+  color: #f8b74e;
+}
+._header{
+  width: 90%;
+  height: 50px;
+  background-color: #030718;
+  box-shadow: 0 1px 5px #1a1e2d;
+  position: fixed;
+  top: 20px;
+  left: 70px;
+  border-radius: 50px;
+  z-index: 2;
+}
+.header-name{
+  display: inline-block;
+  position: fixed;
+  color: white;
+  top: 35px;
+  left: 150px;
+}
+.title-span{
+  background-color: #f8b74e;
+  color: black;
+  border-radius: 4px;
+  padding: 4px;
+}
+.title{
+  font-weight: 600;
+  font-size: 18px;
+}
+.menu_nav{
+  display: inline-block;
+  position: absolute;
+  right: 100px;
+  top: 15px;
+}
+.nav_item a::after{
+  position: absolute;
+  content: '';
+  height: 4px;
+  width: 0;
+  background-color: orange;
+  bottom: -5px;
+  left: 0px;
+  transition: 0.4s ease-in-out;
+}
+.nav_item a:hover::after{
+  width: 100%;
+}
+.list .nav_item{
+  display: inline-block;
+  margin-inline:0.5rem ;
+  position: relative;
+}
+.nav_item a{
+  text-decoration: none;
+  border-radius: 8px;
+  color: white;
+  text-align: center;
+  position: relative;
+  width: 200px;
+  margin-left: 10px;
+ 
+}
+
+.home{
+  height: 100vh;
+  margin: 0;
+  background: radial-gradient(#030718,#111828);
+  display: flex;
+}
+.content-container{
+  display: block;
+  margin: 200px 100px;
+  margin-bottom: 0;
+  height: 100vh;
+}
+.profile-container{
+  position: absolute;
+  margin: 170px;
+  width: 260px;
+  right: 50px;
+}
+.greet{
+  font-size:3em ;
+  color: white;
+}
+.name{
+   font-size:3em ;
+   color: white;
+}
+.surname{
+  background-color: #f8b74e;
+  color: black;
+  padding: 8px;
+  border-radius: 10px;
+}
+.description{
+  color: white;
+  font-size: 1em;
+  font-weight: normal;
+}
+.contact_button{
+  height: 35px;
+  width: 120px;
+  color: #f8b74e;
+  font-size: 1rem;
+  border-radius: 8px;
+  margin-top: 30px;
+  background-color: transparent;
+  border: 2px solid #f8b74e;
+  font-weight: bold;
+  position: relative;
+  z-index: 0;
+  transition: color 0.5s;
+}
+.contact_button::after{
+  position: absolute;
+  content: '';
+  background-color: #f8b74e;
+  height: 100%;
+  width: 0;
+  left: 0;
+  top: 0;
+  transition: 0.4s ease-in-out;
+  z-index: -1;
+}
+
+.contact_button:hover{
+  color: black;
+}
+
+.contact_button:hover::after{
+  width: 100%;
+  color: white;
+  
+}
+.icons{
+  margin-top: 100px;
+  display: block;
+}
+i{
+  margin-right: 20px;
+}
+.fa-linkedin{
+  color: #f8b74e;
+  font-size: 22px;
+}
+.fa-facebook{
+    color: #f8b74e;
+  font-size: 22px;
+}
+.fa-github{
+  font-size: 22px;
+  color: #f8b74e;
+}
+.home__blob-img {
+  width: 360px;
+  height: 450px;
+  transform: translateY(-20px);
+}
+.aboutme-img{
+  width: 250px;
+  margin-right: 50px;
+  margin-left: 200px;
+}
+.about{
+  height: 100vh;
+  background-color: #030718;
+  display: flex;
+  align-items: center;
+}
+.info-about-me > h2{
+  font-size: 3rem;
+  margin-top: 20px;
+  margin-bottom:25px;
+    color: white;
+}
+.info-about-me > h4{
+  margin-bottom:25px;
+  color: #f8b74e;
+}
+.info-about-me > p{
+  color: #c2c7cd;
+}
+.info-about-me{
+  width: 600px;
+  height: 350px;
+}
+.about-ME{
+  background-color: #f8b74e;
+  color: black;
+  border-radius: 8px;
+  padding: 2px 8px 2px 8px;
+}
+.about-meicons{
+  margin-top: 20px;
+  margin-left: 20px;
+}
+.skills{
+  height: 80vh;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.skills h1{
+  color: white;
+  font-size: 2.5rem;
+  text-align: center;
+}
+.skills_items{
+  list-style-type: none;
+}
+.progress{
+  display: inline-block;
+  height: 15px;
+  width: 200px;
+  border:1px solid white;
+  border-radius:8px ;
+  overflow: hidden;
+}
+.prog-bar{
+  width: 65%;
+  height: 20px;
+  background-color: #c2c7cd;
+}
+.css-prog-bar{
+  width: 45%;
+  height: 20px;
+  background-color: #c2c7cd;
+}
+.js-prog-bar{
+  width: 25%;
+  height: 30px;
+  background-color: #c2c7cd;
+}
+.java-prog-bar{
+  width: 15%;
+  height: 30px;
+  background-color: #c2c7cd;
+}
+.rn-prog-bar{
+  width: 35%;
+  height: 30px;
+  background-color: #c2c7cd;
+}
+.percentage{
+  color: white;
+  margin-left: 10px;
+}
+.skill-html,.css-skill,.js-skill,.java-skill,.rn-skill{
+  color: white;
+  display: inline;
+}
+.skills-list{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-items: center;
+}
+.fa-html5{
+  color: #f06529;
+  font-size: 2rem;
+}
+.html-container,.css-container,.js-container,.java-container,.rn-container{
+  padding: 15px;
+}
+.fa-css3-alt,.fa-js,.fa-java,.fa-react{
+  font-size: 2rem;
+}
+.html-label,.css-label,.js-label,.java-label,.rn-label{
+  position: absolute;
+  transform: translateY(-3px);
+  color: white;
+  font-size: 12px;
+}
+.contact{
+    height:90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.contact h2{
+  color: white;
+  text-align: center;
+}
+.contact-form{
+display: flex;
+flex-direction: column;
+padding: 16px;
+justify-content: space-between;
+align-items: center;
+background-color:  #030718; 
+border-radius: 8px;
+box-shadow: 0px 0px 5px rgba(75, 73, 73, 0.664);
+}
+.contact-form input{
+  width: 300px;
+}
+.contact-form textarea{
+  width: 300px;
+  height: 100px;
+  margin-bottom: 20px;
+  padding-left: 5px;
+}
+.contact-form button{
+  width: 200px;
+}
+.input-container{
+  display: flex;
+  flex-direction: column;
+}
+.input-container label{
+  color: white;
+}
+#name, #email{
+  margin-bottom: 20px;
+  height: 30px;
+  padding-left: 5px;
+}
+.submit_button{
+  height: 35px;
+  background-color: transparent;
+  border: 1px solid #f8b74e;
+  color:#f8b74e ;
+  font-weight: bold;
+  border-radius: 10px;
+  font-size: 1rem;
+  position: relative;
+  z-index: 0;
+  overflow: hidden;
+}
+.submit_button::after{
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 0;
+  background-color: #f8b74e;
+  bottom: 0;
+  left: 0;
+  transition: 0.3s ease-in-out;
+  z-index: -1;
+}
+.submit_button:hover{
+  color: black;
+}
+.submit_button:hover::after{
+  height: 100%;
+}
+footer{
+  height: 30vh;
+  color: white;
+  background-color: #030718;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+footer h2{
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+footer p{
+  margin-bottom: 10px;
+}
+.links{
+  margin-bottom: 20px;
+}
+.links a{
+  text-decoration: none;
+  color:#38bdf8;
+  margin:0px 10px;
+}
+hr{
+  width: 70%;
+  margin-left: 15%;
+  margin-bottom: 20px;
+}
